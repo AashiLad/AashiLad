@@ -1,4 +1,6 @@
 ## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aashi Lad</h1>
+<h3 align="center">Data Science and Machine Learning Enthusiast</h3>
 
 <!--
 **AashiLad/AashiLad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
